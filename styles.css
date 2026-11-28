@@ -1354,7 +1354,7 @@ footer > span {
   align-self: flex-end;
   border-color: var(--ink);
   border-radius: 12px 3px 12px 12px;
-  color: #FFFFFF;
+  color: black;
   background: var(--ink);
 }
 
@@ -1606,9 +1606,21 @@ footer > span {
     height: auto;
     max-height: none;
     min-height: 640px;
+    flex-direction: column-reverse !important;
+    align-items: stretch !important;
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     padding: 105px 20px 20px;
+  }
+
+  .hero-image {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  .hero-image img {
+    max-width: 100% !important;
+    width: 100% !important;
   }
 
   .hero-copy {
