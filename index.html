@@ -149,10 +149,9 @@
         <div class="about-grid reveal">
           <div class="portrait-card" aria-label="Atharva Joshi profile card">
             <div class="portrait-shape">
-              <div class="portrait-initial" role="img" aria-label="Atharva Joshi monogram">
-                <span class="monogram-a">A</span>
-                <span class="monogram-j">J</span>
-                <span class="monogram-stamp">ATHARVA<br />JOSHI</span>
+              <div class="scene-3d" role="img" aria-label="Interactive 3D geometric data core">
+                <canvas class="scene-3d-canvas" id="about-3d-canvas"></canvas>
+                <span class="scene-3d-hint" aria-hidden="true">Drag to rotate</span>
               </div>
             </div>
             <div class="portrait-footer">
@@ -277,18 +276,15 @@
             type="button"
             class="cert-card"
             data-open-cert-modal
-            data-cert-src="./assets/bah-certificate.pdf"
-            data-cert-type="pdf"
+            data-cert-src="./assets/bah-certificate.jpg"
             data-cert-alt="Bharatiya Antariksh Hackathon Participation Certificate"
           >
             <div class="cert-card-media">
-              <iframe
-                class="cert-card-pdf"
-                src="./assets/bah-certificate.pdf#view=Fit&toolbar=0&navpanes=0&scrollbar=0"
-                title="Bharatiya Antariksh Hackathon Participation Certificate"
-                scrolling="no"
-                tabindex="-1"
-              ></iframe>
+              <img
+                src="./assets/bah-certificate.jpg"
+                alt="Bharatiya Antariksh Hackathon Participation Certificate"
+                loading="lazy"
+              />
             </div>
             <div class="cert-card-body">
               <p>Space innovation hackathon</p>
